@@ -21,8 +21,8 @@ MMM DD HH:mm:ss hostname application message
 
 Example:
 ```
-Feb  2 15:49:02 app-prod16-aws-use01 cmicprod_adminServer.out #011at oracle.jbo.server.EntityImpl.doDML(EntityImpl.java:9798)
-Feb  2 15:49:02 app-prod16-aws-use01 cmicprod_adminServer.out #011at ca.cmic.field.submittals.entity.v2.PmSubmittalV2VImpl.doDML(PmSubmittalV2VImpl.java:1183)
+Mar 15 08:32:47 server-app-12-prod application.out #011at com.example.core.ProcessImpl.executeTask(ProcessImpl.java:4521)
+Mar 15 08:32:48 server-app-12-prod application.out #011at com.example.handler.RequestHandler.processData(RequestHandler.java:2156)
 ```
 
 Where:
